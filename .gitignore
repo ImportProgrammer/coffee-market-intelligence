@@ -33,7 +33,7 @@ docs/
 .claude/
 
 # Archivos duplicados / temporales
-raw/
+/raw/
 *.pdf
 
 # Lock file (se regenera con uv sync)
