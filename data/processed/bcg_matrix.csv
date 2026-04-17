@@ -1,0 +1,49 @@
+country,coffee_type,bcg_quadrant,last_real,growth_pct,cluster_name,opportunity_score,recomendacion
+Brazil,Arabica/Robusta,Estrella,1320000000.0,9.578700796448668,Emergentes en expansión,0.901,INVERTIR: mercado grande y en crecimiento
+Colombia,Arabica,Estrella,121486440.0,21.189948224688735,Mercados maduros estables,0.645,INVERTIR: mercado grande y en crecimiento
+Kenya,Arabica,Interrogante,4290000.0,24.83623957883629,Mercados maduros estables,0.632,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Ethiopia,Arabica,Estrella,226860000.0,10.536875400149691,Emergentes en expansión,0.608,INVERTIR: mercado grande y en crecimiento
+Indonesia,Robusta/Arabica,Estrella,288360000.0,9.109472407208452,Emergentes en expansión,0.597,INVERTIR: mercado grande y en crecimiento
+Democratic Republic of Congo,Robusta/Arabica,Estrella,11880000.0,0.903343552373692,Mercados maduros estables,0.575,INVERTIR: mercado grande y en crecimiento
+Dominican Republic,Arabica/Robusta,Estrella,22620000.0,2.8232630404943397,Mercados maduros estables,0.571,INVERTIR: mercado grande y en crecimiento
+Costa Rica,Arabica,Estrella,21120000.0,3.2781775737313,Mercados maduros estables,0.571,INVERTIR: mercado grande y en crecimiento
+Bolivia (Plurinational State of),Arabica,Interrogante,3660000.0,12.569114230313485,Mercados maduros estables,0.568,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Peru,Arabica,Estrella,15000000.0,3.637525771637473,Mercados maduros estables,0.568,INVERTIR: mercado grande y en crecimiento
+Congo,Robusta,Interrogante,180000.0,0.3760245613935176,Mercados maduros estables,0.566,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Mexico,Arabica/Robusta,Estrella,145500000.0,1.5449186421326644,Mercados maduros estables,0.563,INVERTIR: mercado grande y en crecimiento
+Haiti,Arabica,Vaca Lechera,20700000.0,-0.7639604840348091,Mercados maduros estables,0.561,OPTIMIZAR: mercado grande pero estancado/en declive
+Panama,Arabica,Interrogante,4020000.0,0.0106187543919444,Mercados maduros estables,0.561,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Nicaragua,Arabica,Estrella,12600000.0,11.605680274494912,Emergentes en expansión,0.56,INVERTIR: mercado grande y en crecimiento
+Nigeria,Robusta,Perro,2400000.0,-4.938014711575178e-05,Mercados maduros estables,0.559,DEPRIORITIZAR: mercado pequeño y en declive
+Guatemala,Arabica/Robusta,Estrella,23580000.0,0.5260764107565263,Mercados maduros estables,0.559,INVERTIR: mercado grande y en crecimiento
+Paraguay,Arabica,Interrogante,1200000.0,0.0822060689767756,Mercados maduros estables,0.557,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Cuba,Arabica,Vaca Lechera,12960000.0,-1.900908020805803,Mercados maduros estables,0.557,OPTIMIZAR: mercado grande pero estancado/en declive
+India,Robusta/Arabica,Vaca Lechera,87000000.0,-0.8195906671374042,Mercados maduros estables,0.556,OPTIMIZAR: mercado grande pero estancado/en declive
+El Salvador,Arabica,Estrella,17520000.0,5.256633507157682,Mercados maduros estables,0.554,INVERTIR: mercado grande y en crecimiento
+Guinea,Robusta,Interrogante,3000000.0,2.4691467446441573,Mercados maduros estables,0.553,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Philippines,Robusta/Arabica,Estrella,195000000.0,9.242125366896325,Emergentes en expansión,0.552,INVERTIR: mercado grande y en crecimiento
+Burundi,Arabica/Robusta,Perro,120000.0,-0.0092128965797577,Mercados maduros estables,0.551,DEPRIORITIZAR: mercado pequeño y en declive
+Liberia,Robusta,Interrogante,300000.0,0.4157196428338006,Mercados maduros estables,0.55,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Uganda,Robusta/Arabica,Estrella,15240000.0,11.815952874261605,Emergentes en expansión,0.547,INVERTIR: mercado grande y en crecimiento
+Cameroon,Robusta/Arabica,Interrogante,4620000.0,0.2230825901943012,Mercados maduros estables,0.546,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Trinidad & Tobago,Robusta,Interrogante,600000.0,0.6188856897026085,Mercados maduros estables,0.544,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Honduras,Arabica,Estrella,21000000.0,2.19962480890743,Mercados maduros estables,0.534,INVERTIR: mercado grande y en crecimiento
+Thailand,Robusta/Arabica,Estrella,84000000.0,12.03564208899066,Emergentes en expansión,0.533,INVERTIR: mercado grande y en crecimiento
+Viet Nam,Robusta/Arabica,Estrella,159000000.0,15.329874779244212,Hipercrecimiento,0.529,INVERTIR: mercado grande y en crecimiento
+Jamaica,Arabica,Interrogante,540000.0,0.0544662859672584,Mercados maduros estables,0.52,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Sierra Leone,Robusta,Perro,300000.0,-3.4558729831710044,Mercados en contracción,0.517,DEPRIORITIZAR: mercado pequeño y en declive
+Sri Lanka,Robusta/Arabica,Perro,2100000.0,-0.0563925873273363,Mercados maduros estables,0.515,DEPRIORITIZAR: mercado pequeño y en declive
+Zimbabwe,Arabica,Interrogante,240000.0,0.0,Mercados en contracción,0.514,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Angola,Robusta/Arabica,Perro,1800000.0,-3.9277872602365695,Mercados maduros estables,0.513,DEPRIORITIZAR: mercado pequeño y en declive
+Côte d'Ivoire,Robusta,Estrella,19020000.0,8.294758679385893,Emergentes en expansión,0.509,INVERTIR: mercado grande y en crecimiento
+Madagascar,Robusta,Vaca Lechera,22500000.0,-0.3266857225107,Mercados maduros estables,0.508,OPTIMIZAR: mercado grande pero estancado/en declive
+Papua New Guinea,Arabica/Robusta,Perro,120000.0,-8.724180091964195,Mercados en contracción,0.507,DEPRIORITIZAR: mercado pequeño y en declive
+Tanzania,Arabica/Robusta,Interrogante,5700000.0,14.72986378493577,Hipercrecimiento,0.501,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Rwanda,Arabica,Interrogante,60000.0,0.127653308359843,Mercados en contracción,0.485,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Malawi,Arabica,Perro,60000.0,-8.11465648709625,Mercados en contracción,0.484,DEPRIORITIZAR: mercado pequeño y en declive
+Ecuador,Arabica/Robusta,Vaca Lechera,8940000.0,-9.884786285914403,Mercados en contracción,0.474,OPTIMIZAR: mercado grande pero estancado/en declive
+Togo,Robusta,Interrogante,15600.0,0.3041922221594939,Mercados en contracción,0.466,EVALUAR: mercado pequeño pero con potencial de crecimiento
+Central African Republic,Robusta,Perro,1200000.0,-0.7713786643151699,Mercados en contracción,0.465,DEPRIORITIZAR: mercado pequeño y en declive
+Gabon,Robusta,Perro,30000.0,-5.315895583768404,Mercados en contracción,0.464,DEPRIORITIZAR: mercado pequeño y en declive
+Ghana,Robusta,Perro,120000.0,-5.654576679504619,Mercados en contracción,0.312,DEPRIORITIZAR: mercado pequeño y en declive
+Venezuela,Arabica,Vaca Lechera,76500000.0,-97.88846700921005,Mercados maduros estables,0.232,OPTIMIZAR: mercado grande pero estancado/en declive
