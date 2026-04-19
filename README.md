@@ -49,18 +49,23 @@ El enunciado solicita identificar "rangos de precios futuros", pero el dataset c
 ## Componentes
 
 ### 1. Análisis Exploratorio (EDA)
+
 Análisis del dataset con enfoque de storytelling: evolución global, rankings, CAGR por país, concentración de mercado (HHI), análisis por tipo de café, capítulo Colombia, y casos atípicos.
 
 ### 2. Clustering de Arquetipos
+
 Segmentación no supervisada (K-Means) sobre features derivadas (CAGR, volatilidad, pendiente, magnitud, ratio de crecimiento). Se identificaron 4 arquetipos: Hipercrecimiento, Emergentes en expansión, Mercados maduros estables, y Mercados en contracción.
 
 ### 3. Forecasting de Demanda
+
 Proyección 2020-2025 con Holt-Winters (Exponential Smoothing) para 48 países. Validación walk-forward con MASE como métrica principal. Incluye intervalos de confianza al 80% y 95%.
 
 ### 4. Matriz de Oportunidades
+
 Matriz BCG adaptada que cruza tamaño actual vs. crecimiento proyectado. Se genera un opportunity score ponderado (crecimiento 40%, tamaño 35%, estabilidad 25%) para rankear mercados.
 
 ### 5. Capa de IA Generativa
+
 Fichas ejecutivas por país generadas con Claude Sonnet 4.5, combinando datos de forecast, cluster y BCG. Chat analítico en lenguaje natural integrado en el dashboard.
 
 ---
@@ -68,7 +73,7 @@ Fichas ejecutivas por país generadas con Claude Sonnet 4.5, combinando datos de
 ## Estructura del repositorio
 
 ```
-ntt/
+coffee-market-intelligence/
 ├── data/
 │   ├── raw/                     # Dataset original (.parquet)
 │   └── processed/               # Clusters, forecasts, BCG matrix
@@ -84,10 +89,7 @@ ntt/
 ├── app/
 │   └── main.py                  # Dashboard Streamlit (3 pestañas)
 ├── reports/
-│   ├── figures/                 # 12 gráficos exportados
-│   └── presentacion.pptx        # Presentación ejecutiva (17 slides)
-├── docs/
-│   └── conceptos_tecnicos.md    # Referencia de conceptos
+│   └── figures/                 # 12 gráficos exportados
 ├── pyproject.toml
 ├── .env.example
 ├── README.md
@@ -99,6 +101,7 @@ ntt/
 ## Instalación y ejecución
 
 ### Prerrequisitos
+
 - Python 3.11+
 - [`uv`](https://docs.astral.sh/uv/)
 - API key de Anthropic (para la capa generativa)
@@ -107,7 +110,7 @@ ntt/
 
 ```bash
 git clone <url-del-repo>
-cd ntt
+cd coffee-market-intelligence
 
 # Instalar dependencias
 uv sync
@@ -131,14 +134,14 @@ uv run streamlit run app/main.py
 
 ## Decisiones técnicas
 
-| Tema | Decisión | Justificación |
-|------|----------|---------------|
-| Precio → Demanda | Proyectar demanda futura | Dataset no contiene precios; demanda es más accionable para una exportadora |
-| Unidad de medida | Se documenta sin asumir | Cross-referencia con ICO sugiere escala ~100x vs bolsas de 60kg; no afecta tendencias |
-| Ceros en datos | Exclusión por severidad | 7 países con >27% ceros excluidos del forecast; se documentan |
-| Modelo de forecast | Holt-Winters (damped) | Robusto para series de 30 puntos; captura tendencia sin sobreajustar |
-| Clustering | K-Means, k=4 | k=2 tenía mejor silhouette pero solo 2 grupos; k=4 da 4 perfiles accionables |
-| Métrica de error | MASE | Robusta a escalas distintas y valores bajos, a diferencia de MAPE |
+| Tema               | Decisión                 | Justificación                                                                         |
+| ------------------ | ------------------------ | ------------------------------------------------------------------------------------- |
+| Precio → Demanda   | Proyectar demanda futura | Dataset no contiene precios; demanda es más accionable para una exportadora           |
+| Unidad de medida   | Se documenta sin asumir  | Cross-referencia con ICO sugiere escala ~100x vs bolsas de 60kg; no afecta tendencias |
+| Ceros en datos     | Exclusión por severidad  | 7 países con >27% ceros excluidos del forecast; se documentan                         |
+| Modelo de forecast | Holt-Winters (damped)    | Robusto para series de 30 puntos; captura tendencia sin sobreajustar                  |
+| Clustering         | K-Means, k=4             | k=2 tenía mejor silhouette pero solo 2 grupos; k=4 da 4 perfiles accionables          |
+| Métrica de error   | MASE                     | Robusta a escalas distintas y valores bajos, a diferencia de MAPE                     |
 
 ---
 
