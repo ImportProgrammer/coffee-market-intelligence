@@ -35,6 +35,8 @@ docs/
 # Archivos duplicados / temporales
 /raw/
 *.pdf
+Resumen_Ejecutivo.txt
+reports/*.pptx
 
 # Lock file (se regenera con uv sync)
 uv.lock
